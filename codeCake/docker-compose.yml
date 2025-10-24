@@ -29,8 +29,6 @@ services:
   mifos-db-server:
     image: postgres:16.1-alpine
     restart: always
-    ports:
-      - ${DB_PORT}:5432
     volumes:
       - "./data/db:/var/lib/postgresql/data"
       - "./scripts/initdb:/docker-entrypoint-initdb.d/"

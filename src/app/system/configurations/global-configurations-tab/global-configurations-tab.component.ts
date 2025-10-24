@@ -62,10 +62,10 @@ export class GlobalConfigurationsTabComponent implements OnInit, AfterViewInit {
   /** Columns to be displayed in configurations table. */
   displayedColumns: string[] = [
     'name',
-    'enabled',
     'value',
     'stringValue',
     'dateValue',
+    'enabled',
     'edit'
   ];
   /** Data source for configurations table. */
