@@ -59,4 +59,5 @@ cypress/
 
 src/assets/env.js
 src/environments/.env.ts
+codeCake/.env
 codeCake/data/db
